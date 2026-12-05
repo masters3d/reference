@@ -1,4 +1,4 @@
-Acute Effects of Fasting on Cognitive Performance: A Systematic Review and Meta-Analysis.
+# Acute Effects of Fasting on Cognitive Performance: A Systematic Review and Meta-Analysis.
 
 Condensed listening version, about 12.5 percent of the length of the full listening version.
 
@@ -8,7 +8,7 @@ Christoph Bamberg: Department of Psychology, Paris Lodron University Salzburg. D
 
 Psychological Bulletin, 2025, Volume 151, Number 9, pages 1147 to 1169.
 
-Introduction.
+## Introduction.
 
 Fasting, meaning going without food for several hours to days, is now one of the most popular eating regimens, and it is generally considered safe and possibly good for long-term health. When glycogen, the body's stored glucose, runs low, the body can use ketone bodies made from fat as fuel instead. Fasting also activates autophagy, a cellular recycling process linked to longevity, and may improve insulin sensitivity. Yet sayings like "breakfast is the most important meal of the day" reflect a common worry that going without food dulls thinking. If it did, fasting would lose much of its appeal in modern societies, where mental performance often matters more than physical labor. Even finding no difference would be a meaningful, and welcome, result.
 
@@ -16,11 +16,11 @@ There are several reasons why fasting might impair cognition. The brain relies m
 
 This meta-analysis aimed to estimate the overall effect of fasting on cognitive performance in healthy people, to identify what explains differences between studies, and to assess how well the findings generalize. Religious fasting, such as during Ramadan, was excluded, because it also bans water and differs in timing and motivation.
 
-Method.
+## Method.
 
 The authors searched seven databases and other sources for studies published from 1923 to February 15, 2025. Eligible studies compared performance on standardized cognitive tasks between fasted and satiated healthy participants, either in separate groups or within the same people. Effects were measured as standardized mean differences, using Hedges's g. Positive values mean that satiated participants performed better, and negative values mean that fasted participants performed better. The authors used Bayesian hierarchical models, which account for multiple results from the same study, and they report 95% credible intervals. They tested whether results depended on fasting duration, time of day, cognitive domain, the use of food pictures in tasks, study design, age, and body mass index, or BMI. The study was preregistered, and its data and code are openly available.
 
-Results.
+## Results.
 
 The final sample was 63 articles, with 71 independent samples, 222 effect sizes, and 3,484 participants. Thirty-one studies used a between-subjects design, 35 a crossover design, and five a repeated-measures design. Fasts lasted from 3 to 336 hours, with a median of 12 hours, and the mean age across studies was 24 years.
 
@@ -34,7 +34,7 @@ Results also depended on study design: fasted participants did better in the fiv
 
 The findings were robust. Leaving out any single study barely changed the estimate. Nearly half the studies were rated at high risk of bias, but studies at low, medium, and high risk did not differ meaningfully, and publication bias analyses showed only minor asymmetry.
 
-Discussion.
+## Discussion.
 
 Contrary to widespread assumptions, fasting did not consistently impair cognitive performance across a broad range of tasks and durations. The authors argue that research should move beyond simply comparing fasted and satiated states and consider situational and individual factors.
 
@@ -44,15 +44,15 @@ Fasting seemed to affect cognition in a mainly domain-general way, but the type 
 
 Children may need particular consideration, since developing brains are more vulnerable to changes in energy supply, and children's higher metabolic demands and greater sensitivity to hunger likely play a role. For healthy adults, especially those practicing intermittent fasting, the modest cognitive trade-offs may be outweighed by potential health benefits. Prior fasting experience may also shape results, but it has rarely been studied; only four studies tested repeated intermittent fasting. And because participants cannot be blinded to whether they are fasting, researchers should measure their expectations about fasting, along with physiological markers such as blood glucose.
 
-Limitations.
+### Limitations.
 
 Many studies left out key details. Only 10 reported blood glucose, 35 did not say when testing took place, and only eight of 28 contacted researchers provided usable data. Most studies were conducted in Western populations, and excluding religious fasting limits the findings to secular contexts. Because researchers approach fasting with opposite assumptions, some expecting harm and others benefit, biases in one subfield may offset those in another. Finally, because the meta-analysis combines group averages, it cannot capture large differences between individuals, some of whom cope well with fasting while others show marked declines in attention, memory, or mood.
 
-Conclusion.
+### Conclusion.
 
 Short-term fasting does not appear to consistently impair cognitive performance in healthy people, and these findings challenge the common belief that fasting inherently compromises cognition. Future studies should precisely report the timing and length of fasts; measure blood glucose, ketones, hunger, fatigue, and mood; examine individual differences; and follow participants over repeated fasting cycles. Fasting can also serve as a tool for studying how cognition is organized, by showing which abilities change together as the body's energy supply shifts.
 
-About This Condensed Version.
+## About This Condensed Version.
 
 This is a condensed adaptation of the article, prepared for text-to-speech listening. It is about 12.5 percent of the length of the full listening version. Original article: Bamberg, C., and Moreau, D. (2025). Acute effects of fasting on cognitive performance: A systematic review and meta-analysis. Psychological Bulletin, 151(9), 1147 to 1169. https://doi.org/10.1037/bul0000492. Copyright 2025 The Author(s). Licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0), https://creativecommons.org/licenses/by/4.0/.
 

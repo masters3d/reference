@@ -1,4 +1,4 @@
-Acute Effects of Fasting on Cognitive Performance: A Systematic Review and Meta-Analysis.
+# Acute Effects of Fasting on Cognitive Performance: A Systematic Review and Meta-Analysis.
 
 Condensed listening version, about 25 percent of the length of the full listening version.
 
@@ -8,11 +8,11 @@ Christoph Bamberg: Department of Psychology, Paris Lodron University Salzburg. D
 
 Psychological Bulletin, 2025, Volume 151, Number 9, pages 1147 to 1169.
 
-Summary.
+## Summary.
 
 Fasting, meaning going without food for several hours to days, is generally considered safe and possibly good for long-term health, but many people worry that it dulls thinking in the short term. This meta-analysis pooled 222 effect sizes from 63 articles, covering 71 independent samples and 3,484 healthy participants, that compared cognitive performance between fasted and satiated states. The median fast lasted 12 hours. On average, there was no meaningful difference between fasted and satiated participants. A few factors mattered, each modestly. The small advantage of satiated participants was larger when testing happened later in the day and in studies of children, it shrank as fasts got longer, and it was slightly larger in tasks with pictures of food. Differences between cognitive domains did not reliably explain why results varied. The authors conclude that cognitive performance stays remarkably stable during short-term fasting, which supports the feasibility of fasting, although some groups and situations may call for more care.
 
-Introduction.
+## Introduction.
 
 When and what to eat is a contentious topic. Sayings like "breakfast is the most important meal of the day" suggest that being fed is key to performing well, yet fasting is now one of the most popular eating regimens, endorsed by many health professionals.
 
@@ -28,7 +28,7 @@ Repeated, intermittent fasting, such as time-restricted feeding and alternate-da
 
 Earlier systematic reviews were mixed. A 2014 review by Benau and colleagues of 10 studies found no consistent differences between fasted and satiated states, and its 2021 update, with 21 more studies, found stronger evidence of decline after single short fasts. A review of breakfast skipping found mostly negative effects, and a meta-analysis found benefits of breakfast for children and adolescents. But breakfast skipping often comes with strong negative expectations, and the reviewed studies were generally of low quality. This meta-analysis therefore included all fasting durations and healthy populations broadly. It aimed to estimate the overall effect of fasting on cognition, to identify what explains differences between studies, and to assess how well the findings generalize, using Bayesian methods to quantify the uncertainty around its estimates.
 
-Method.
+## Method.
 
 The authors searched seven databases, including PubMed, APA PsycInfo, Web of Science, and Scopus, for articles from 1923 to February 15, 2025. They also screened Google Scholar, preprint servers, and the reference lists of included articles, and contacted authors when data were missing. Search terms combined words for fasting, such as hunger, intermittent fasting, and calorie restriction, with words for cognition, such as attention, memory, and executive function.
 
@@ -38,7 +38,7 @@ From each study, the authors extracted all available accuracy and response-time 
 
 Effects were measured as standardized mean differences, using Hedges's g. Positive values mean that satiated participants performed better, and negative values mean that fasted participants performed better. The authors fitted Bayesian hierarchical models, with effect sizes nested within studies, which handles multiple measures from the same study, and they report medians with 95% credible intervals. The moderators were fasting duration, time of day, cognitive domain, the use of food pictures as stimuli, study design, age, and BMI. The seven cognitive domains were attention, inhibitory control, working memory, cognitive flexibility, long-term memory, perceptual accuracy, and general executive function. The authors checked robustness by leaving out each study in turn and by trying different priors, and they tested for publication bias with a trim-and-fill analysis and a precision-effect test. The study was preregistered at PROSPERO, and its data and code are openly available.
 
-Results.
+## Results.
 
 The database search returned 58,665 records. After duplicates were removed, 24,667 abstracts were screened and 175 full texts assessed. The final sample was 63 articles, with 71 independent samples, 222 effect sizes, and 3,484 participants. Thirty-one studies used a between-subjects design, 35 a crossover design, and five a repeated-measures design. The median sample had 38 participants. Fasts lasted from 3 to 336 hours, with a median of 12 hours. The mean age was 24 years, the mean BMI was 22.48, and on average 70% of participants were female.
 
@@ -56,7 +56,7 @@ Age was a notable moderator. For each additional year of mean age, the differenc
 
 Several checks suggested that the results are robust. Leaving out any single study barely changed the estimate. Nearly half the studies were rated at high risk of bias, but studies at low, medium, and high risk did not differ meaningfully. A trim-and-fill analysis suggested that 19 studies might be missing on the side favoring satiated participants; filling them in raised the estimate slightly, to 0.06. The precision-effect test found no significant funnel plot asymmetry.
 
-Discussion.
+## Discussion.
 
 Contrary to widespread assumptions, the meta-analysis found no consistent evidence that fasting impairs cognitive performance across a broad range of tasks and fasting durations. The estimate pointed to marginally worse performance when fasted, but with substantial uncertainty. The authors argue that research should move beyond simple comparisons of fasted versus satiated states toward a context-sensitive framework that considers situational and individual moderators.
 
@@ -68,7 +68,7 @@ Age stood out: children showed clear performance decrements when fasted, whereas
 
 Two further factors deserve study. Prior fasting experience is rarely examined, and most studies treated it as a reason to exclude participants. Only four studies tested repeated intermittent fasting, all published between 2022 and 2025, which is too few to separate adaptation from novelty. And because participants cannot be blinded to whether they are fasting, their expectations may shape results. Researchers should therefore measure beliefs about fasting and collect physiological markers such as blood glucose, which would also check that participants complied.
 
-Limitations and Methodological Considerations.
+### Limitations and Methodological Considerations.
 
 Many studies left out key details. Only 10 reported blood glucose, seven did not state fasting duration, 18 gave only vague ranges or minimum thresholds, and 35 did not say when testing took place. Many otherwise eligible studies could not be included because effect sizes were missing, and only eight of 28 contacted researchers provided usable data. Most studies were conducted in Western populations, which raises questions about how well the findings apply across cultures.
 
@@ -76,13 +76,13 @@ Publication bias analyses showed only minor asymmetry, with fewer small positive
 
 Finally, people differ substantially in how fasting affects them. Some appear resilient, whereas others show marked declines in attention, memory, or mood, and a meta-analysis of group-level effects cannot capture these differences. Highly reliable tasks may even mask genuine changes in cognitive state. Meta-analyses of individual participant data could model differences within and between people in more detail.
 
-Conclusion and Future Directions.
+### Conclusion and Future Directions.
 
 Short-term fasting does not appear to consistently impair cognitive performance in healthy people, and these findings challenge the common belief that fasting inherently compromises cognition. Future studies should standardize and precisely report fasting durations; combine physiological markers, such as blood glucose and ketones, with measures of hunger, fatigue, and mood; examine individual differences; and follow participants over repeated fasting cycles. The frequent discrepancies between within-subjects and between-subjects studies also call for careful design, and consistent protocols, preregistration, and complete reporting will help future syntheses.
 
 Fasting is also a valuable tool for studying how cognition is organized, because it can reveal which cognitive abilities change together, and which stay stable, as the body's energy supply shifts. For example, if attention and working memory declined together early in a fast but separated during ketogenesis, that would inform debates about whether they rely on shared or distinct energy resources.
 
-About This Condensed Version.
+## About This Condensed Version.
 
 This is a condensed adaptation of the article, prepared for text-to-speech listening. It is about 25 percent of the length of the full listening version. Original article: Bamberg, C., and Moreau, D. (2025). Acute effects of fasting on cognitive performance: A systematic review and meta-analysis. Psychological Bulletin, 151(9), 1147 to 1169. https://doi.org/10.1037/bul0000492. Copyright 2025 The Author(s). Licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0), https://creativecommons.org/licenses/by/4.0/.
 
